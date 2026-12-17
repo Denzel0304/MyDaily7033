@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "vix": {
-    "value": 23.77,
-    "pct": -6.42
+    "value": 20.38,
+    "pct": -14.26
   },
   "nasdaq": {
-    "value": 23448.5,
-    "pct": 1.48
+    "value": 24420.18,
+    "pct": 4.14
   },
   "kospi": {
-    "value": 5039.69,
+    "value": 5153.66,
     "pct": null
   },
   "usdkrw": {
-    "value": 1354.91,
-    "pct": 2.39
+    "value": 1340.06,
+    "pct": -0.06
   },
   "top_stock": {
     "rank1": "애플",
     "rank2": "구글",
-    "cap_diff_pct": 45.1
+    "cap_diff_pct": 38.8
   }
 }
