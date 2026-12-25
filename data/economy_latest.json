@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "vix": {
     "value": 14.82,
-    "pct": -5.48
+    "pct": null
   },
   "nasdaq": {
     "value": 25187.15,
@@ -10,11 +10,11 @@
   },
   "kospi": {
     "value": 5246.43,
-    "pct": null
+    "pct": 0.44
   },
   "usdkrw": {
-    "value": 1333.0,
-    "pct": -0.25
+    "value": 1332.78,
+    "pct": -0.26
   },
   "top_stock": {
     "rank1": "애플",
